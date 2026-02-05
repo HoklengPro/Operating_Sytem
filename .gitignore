@@ -1,0 +1,24 @@
+# Compiled files
+*.o
+*.exe
+*.out
+linux_pthreads
+windows_threads
+
+# Java compiled files
+*.class
+
+# Archives
+*.tar.gz
+*.zip
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
